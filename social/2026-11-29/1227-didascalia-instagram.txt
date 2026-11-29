@@ -1,0 +1,15 @@
+L’ai potrebbe decriptare le password di home banking? 🔐
+
+In questi giorni gira una voce inquietante: i laboratori di intelligenza artificiale avrebbero trovato il modo di rompere RSA, il sistema che da quasi 50 anni protegge home banking, email e acquisti online. A rilanciarla, il 24 e 25 novembre, è stato l'informatico Scott Aaronson sul suo blog: si è detto quasi certo che i laboratori abbiano scoperte clamorose in crittografia, ma ha precisato di non sapere quali e che una voce resta una voce.
+
+Come funziona il lucchetto? RSA, inventato nel 1977 da Rivest, Shamir e Adleman, si basa su un fatto semplice: moltiplicare due numeri primi enormi è facile, ma ritrovarli partendo dal risultato è così difficile che i computer di oggi non ci riescono in tempi utili.
+
+Cosa sappiamo davvero: al 28 novembre nessuno ha mostrato una prova pubblica che RSA sia stato violato. Le chiavi più grandi scomposte finora sono di circa 900 bit, mentre quelle in uso sono di 2048 bit o più. Intanto il NIST, l'ente americano degli standard, ha già fissato le date: RSA sconsigliato dopo il 2030 e vietato nei suoi standard dopo il 2035, per passare a nuovi algoritmi pensati anche contro i computer quantistici.
+
+Quindi niente panico, ma il cambio di lucchetto è già cominciato.
+
+Ogni giorno una cosa che senti dire, spiegata in 20 secondi: segui Briefology.
+
+Ti fideresti ancora dell'home banking se RSA cadesse? Rispondi sì o no nei commenti 👇
+
+#briefology #crittografia #intelligenzaartificiale #sicurezzainformatica #comefunziona

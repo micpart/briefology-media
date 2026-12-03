@@ -1,0 +1,15 @@
+Cubo di Rubik risolto in un battito di ciglia? 🧩
+
+Il 1° dicembre Mitsubishi Electric ha annunciato un nuovo record mondiale Guinness: il suo robot ha risolto un cubo di Rubik in 0,081 secondi. Il record precedente, 0,103 secondi, era di un gruppo di studenti della Purdue University, negli Stati Uniti. Il miglior tempo di una persona è 2,51 secondi.
+
+Per capire quanto è poco: un battito di ciglia dura circa 0,2-0,3 secondi. Il cubo è già risolto prima che tu abbia riaperto gli occhi.
+
+Il trucco è che il robot non ragiona mentre gira. Prima le telecamere leggono i colori delle facce, poi il computer calcola tutta la sequenza di mosse. Solo a quel punto partono i motori.
+
+E le mosse sono poche: dal 2010 è dimostrato che qualsiasi cubo mescolato si risolve in 20 mosse al massimo, anche se le combinazioni possibili sono più di 43 miliardi di miliardi. I motori del robot girano una faccia di 90 gradi in 4 millesimi di secondo.
+
+Ogni giorno una cosa che vedi sempre, spiegata in 20 secondi: segui Briefology.
+
+Tu il cubo di Rubik l'hai mai risolto? Sì o no?
+
+#comefunziona #tecnologia #scienza #cubodirubik #robot

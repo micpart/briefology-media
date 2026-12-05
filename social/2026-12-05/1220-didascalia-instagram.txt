@@ -1,0 +1,15 @@
+Perché l'intelligenza artificiale beve acqua? 💧
+
+Acqua e computer di solito non vanno d'accordo. Eppure i grandi centri di calcolo dell'intelligenza artificiale, i data center, ne consumano moltissima.
+
+Il motivo è il calore. Migliaia di processori lavorano giorno e notte e scaldano come il telefono che ti scotta in mano, moltiplicato per milioni. Se non vengono raffreddati, si fermano.
+
+Molti data center usano torri di raffreddamento: l'acqua assorbe il calore ed evapora portandolo via, proprio come il sudore sulla pelle. Per questo gran parte dell'acqua non torna indietro: nelle torri ne evapora circa il 70-80%.
+
+Se ne parla in questi giorni: in Belgio, a Farciennes, Google ha dovuto fermare su ordine della Regione Vallonia il cantiere di un data center che sarebbe stato raffreddato con l'acqua del fiume Sambre. Il progetto prevedeva di prelevarne 600.000 litri all'ora, e meno di un quarto sarebbe tornato nel fiume. Il permesso è stato revocato; Google ha fatto ricorso e l'udienza è fissata a gennaio.
+
+Ogni giorno una cosa che usi sempre, spiegata in 20 secondi: segui Briefology.
+
+Sapevi che l'intelligenza artificiale consuma acqua? Sì o no?
+
+#briefology #intelligenzaartificiale #tecnologia #comefunziona #acqua

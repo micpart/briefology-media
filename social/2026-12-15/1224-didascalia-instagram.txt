@@ -1,0 +1,15 @@
+Il telefono dorme ma sente «Ehi Siri». Come fa? 📱
+
+In questi giorni Apple ha rinviato due nuove funzioni dell'Apple Watch, Siri Recap e Live Rewind, pensate per ascoltare e riassumere le conversazioni: troppi dubbi sulla privacy e qualche errore (scambiavano l'audio della TV o di un telefono vicino per una conversazione da riassumere).
+
+Ma allora il telefono ci ascolta sempre? Per la parola di attivazione funziona così.
+
+Dentro c'è un secondo chip, piccolo e a basso consumo, che resta acceso anche a schermo spento. Non capisce le frasi: conosce una sola parola. Confronta il suono, un pezzetto da 0,2 secondi alla volta, con «Ehi Siri» (o «Ok Google» sugli Android).
+
+Solo quando riconosce la parola sveglia il processore principale, e solo da lì Siri ascolta la tua domanda. Se si è sbagliato, il telefono torna a dormire.
+
+Ogni giorno una cosa che vedi sempre, spiegata in 20 secondi: segui Briefology.
+
+Pensavi che il telefono ti ascoltasse sempre? Sì o no?
+
+#tecnologia #smartphone #comefunziona #scienza #briefology

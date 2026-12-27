@@ -1,0 +1,17 @@
+Dati della carta rubati: perché non si può pagare? 💳
+
+Nexi, il gruppo italiano dei pagamenti, ha confermato un accesso non autorizzato a uno dei suoi sistemi, scoperto il 10 dicembre: sono stati sottratti dati delle carte usate in circa 42mila pagamenti e, in un numero limitato di casi, anche il codice di sicurezza (CVV). L'azienda ha avvisato i clienti coinvolti e il Garante della privacy.
+
+Nexi però dice che questi dati, da soli, non bastano per completare i pagamenti protetti dall'autenticazione forte. Perché?
+
+Perché per pagare online in Europa le regole chiedono due prove di tipo diverso: qualcosa che sai (un PIN o una password), qualcosa che hai (il telefono) o qualcosa che sei (l'impronta o il viso).
+
+Numero, scadenza e CVV non contano come prova: sono stampati sulla carta, quindi chi ha la carta o i suoi dati li conosce già. Per questo, quando paghi online, ti arriva la richiesta di conferma sull'app della banca.
+
+Attenzione: non vale sempre. Per alcuni pagamenti piccoli o per gli abbonamenti già autorizzati la conferma può non essere chiesta. Controlla i movimenti della carta e non confermare mai un pagamento che non hai fatto tu, nemmeno se te lo chiede qualcuno al telefono.
+
+Ogni giorno una cosa che vedi sempre, spiegata in 20 secondi: segui Briefology.
+
+Ti è mai arrivata una notifica per un pagamento che non avevi fatto? Sì o no? Scrivilo nei commenti 👇
+
+#sicurezzainformatica #tecnologia #comefunziona #cartadicredito #briefology

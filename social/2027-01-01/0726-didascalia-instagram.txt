@@ -1,0 +1,17 @@
+200 banche spengono l'app per 4 giorni. Perché? 🏦🔒
+
+Dalle 18 del 31 dicembre alle 7 del 4 gennaio home banking e app di oltre 200 banche e intermediari serviti dal consorzio informatico CSE sono spenti: circa 5 milioni di clienti online restano senza accesso digitale. Non è un guasto: è una scelta preventiva contro gli attacchi hacker.
+
+L'idea è semplice: un servizio online è una porta aperta 24 ore su 24, e chi attacca prova a forzarla in continuazione. Una porta chiusa non si può forzare. Intanto i tecnici usano queste 85 ore per chiudere i punti deboli dei sistemi.
+
+Perché proprio adesso? Durante le feste ci sono meno persone di guardia e un attacco verrebbe scoperto più tardi. In più il consorzio era già stato colpito nei giorni di Natale, con i servizi fermi dal 25 al 28 dicembre; l'amministratore delegato ha detto che non sono stati rubati né dati né soldi. Secondo lui, oggi l'intelligenza artificiale aiuta chi attacca a trovare le falle più in fretta.
+
+Se la tua banca è tra queste, segui solo i suoi avvisi ufficiali e diffida di chi ti chiede codici via SMS o al telefono "per riattivare l'app".
+
+Ogni giorno una cosa che vedi sempre, spiegata in 20 secondi: segui Briefology.
+
+Secondo te 4 giorni senza app sono giusti? Rispondi sì o no 👇
+
+Fonti: Il Fatto Quotidiano, Economy Magazine, Cybersecurity360 (dicembre 2026).
+
+#briefology #sicurezzainformatica #tecnologia #comefunziona #homebanking
